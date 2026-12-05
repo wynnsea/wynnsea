@@ -42,12 +42,12 @@ Backend developer focused on web services, APIs, and small developer tools.
 <!-- projects:start -->
 | Project | Built with |
 | :--- | :--- |
-| [ai-portfolio](https://github.com/wynnsea/ai-portfolio) | TypeScript |
 | [photobooth](https://github.com/wynnsea/photobooth) | TypeScript |
-| [vibe-coding-app](https://github.com/wynnsea/vibe-coding-app) | Dart |
-| [wynndev-server-agent](https://github.com/wynnsea/wynndev-server-agent) | CSS |
-| [wynndiff-bridge](https://github.com/wynnsea/wynndiff-bridge) | Go |
 | [inventory-manajemen](https://github.com/wynnsea/inventory-manajemen) | PHP |
+| [wynndiff-bridge](https://github.com/wynnsea/wynndiff-bridge) | Go |
+| [vibe-coding-app](https://github.com/wynnsea/vibe-coding-app) | Dart |
+| [ai-portfolio](https://github.com/wynnsea/ai-portfolio) | TypeScript |
+| [wynndev-server-agent](https://github.com/wynnsea/wynndev-server-agent) | CSS |
 <!-- projects:end -->
 
 ### Stack
