@@ -42,10 +42,10 @@ Backend developer focused on web services, APIs, and small developer tools.
 <!-- projects:start -->
 | Project | Built with |
 | :--- | :--- |
+| [inventory-manajemen](https://github.com/wynnsea/inventory-manajemen) | PHP |
 | [smart-home](https://github.com/wynnsea/smart-home) | Dart |
 | [smart-home-service](https://github.com/wynnsea/smart-home-service) | Go |
 | [photobooth](https://github.com/wynnsea/photobooth) | TypeScript |
-| [inventory-manajemen](https://github.com/wynnsea/inventory-manajemen) | PHP |
 | [wynndiff-bridge](https://github.com/wynnsea/wynndiff-bridge) | Go |
 | [vibe-coding-app](https://github.com/wynnsea/vibe-coding-app) | Dart |
 <!-- projects:end -->
