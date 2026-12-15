@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 226" width="840" height="226" role="img" aria-label="wynnsea, AI engineer in Bekasi, Indonesia" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<style>@media (prefers-reduced-motion:no-preference){.s0{animation:s0 11s linear infinite}@keyframes s0{to{transform:translateX(-120px)}}.s1{animation:s1 15s linear infinite}@keyframes s1{to{transform:translateX(-168px)}}.s2{animation:s2 19s linear infinite}@keyframes s2{to{transform:translateX(-210px)}}.r0{animation:r0 7s ease-in-out 0.00s infinite alternate}@keyframes r0{from{transform:translateX(-0.71px)}to{transform:translateX(0.71px)}}.r1{animation:r1 7s ease-in-out -0.45s infinite alternate}@keyframes r1{from{transform:translateX(-0.87px)}to{transform:translateX(0.87px)}}.r2{animation:r2 7s ease-in-out -0.90s infinite alternate}@keyframes r2{from{transform:translateX(-1.09px)}to{transform:translateX(1.09px)}}.r3{animation:r3 7s ease-in-out -1.35s infinite alternate}@keyframes r3{from{transform:translateX(-1.38px)}to{transform:translateX(1.38px)}}.r4{animation:r4 7s ease-in-out -1.80s infinite alternate}@keyframes r4{from{transform:translateX(-1.72px)}to{transform:translateX(1.72px)}}.r5{animation:r5 7s ease-in-out -2.25s infinite alternate}@keyframes r5{from{transform:translateX(-2.12px)}to{transform:translateX(2.12px)}}.r6{animation:r6 7s ease-in-out -2.70s infinite alternate}@keyframes r6{from{transform:translateX(-2.58px)}to{transform:translateX(2.58px)}}.r7{animation:r7 7s ease-in-out -3.15s infinite alternate}@keyframes r7{from{transform:translateX(-3.11px)}to{transform:translateX(3.11px)}}.r8{animation:r8 7s ease-in-out -3.60s infinite alternate}@keyframes r8{from{transform:translateX(-3.69px)}to{transform:translateX(3.69px)}}.r9{animation:r9 7s ease-in-out -4.05s infinite alternate}@keyframes r9{from{transform:translateX(-4.33px)}to{transform:translateX(4.33px)}}.r10{animation:r10 7s ease-in-out -4.50s infinite alternate}@keyframes r10{from{transform:translateX(-5.03px)}to{transform:translateX(5.03px)}}}</style>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop offset="0" stop-color="#05172A"/><stop offset="1" stop-color="#0E3352"/></linearGradient>
+<linearGradient id="glow" x2="0" y2="1"><stop offset="0" stop-color="#2D7FA8" stop-opacity="0"/><stop offset="1" stop-color="#2D7FA8" stop-opacity=".45"/></linearGradient>
+<linearGradient id="sea" x2="0" y2="1"><stop offset="0" stop-color="#0B2F4D"/><stop offset="1" stop-color="#03111F"/></linearGradient>
+<clipPath id="frame"><rect width="840" height="226" rx="14"/></clipPath>
+<text id="name" x="40" y="129" font-size="96" font-weight="700" letter-spacing="-2.5" fill="#EAF7FB">wynnsea</text>
+<clipPath id="b0"><rect x="-20" y="136.0" width="880" height="2.0"/></clipPath><clipPath id="b1"><rect x="-20" y="139.0" width="880" height="2.8"/></clipPath><clipPath id="b2"><rect x="-20" y="143.1" width="880" height="3.6"/></clipPath><clipPath id="b3"><rect x="-20" y="148.3" width="880" height="4.4"/></clipPath><clipPath id="b4"><rect x="-20" y="154.6" width="880" height="5.2"/></clipPath><clipPath id="b5"><rect x="-20" y="162.0" width="880" height="6.0"/></clipPath><clipPath id="b6"><rect x="-20" y="170.5" width="880" height="6.8"/></clipPath><clipPath id="b7"><rect x="-20" y="180.1" width="880" height="7.6"/></clipPath><clipPath id="b8"><rect x="-20" y="190.8" width="880" height="8.4"/></clipPath><clipPath id="b9"><rect x="-20" y="202.6" width="880" height="9.2"/></clipPath><clipPath id="b10"><rect x="-20" y="215.5" width="880" height="10.0"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="840" height="134" fill="url(#sky)"/>
+<rect y="64" width="840" height="70" fill="url(#glow)"/>
+<rect y="134" width="840" height="92" fill="url(#sea)"/>
+<path class="s0" d="M0 156Q30.0 152.8 60.0 156Q90.0 159.2 120.0 156Q150.0 152.8 180.0 156Q210.0 159.2 240.0 156Q270.0 152.8 300.0 156Q330.0 159.2 360.0 156Q390.0 152.8 420.0 156Q450.0 159.2 480.0 156Q510.0 152.8 540.0 156Q570.0 159.2 600.0 156Q630.0 152.8 660.0 156Q690.0 159.2 720.0 156Q750.0 152.8 780.0 156Q810.0 159.2 840.0 156Q870.0 152.8 900.0 156Q930.0 159.2 960.0 156" fill="none" stroke="#7FDCEB" stroke-opacity="0.22" stroke-width="1.2"/>
+<path class="s1" d="M0 180Q42.0 175.2 84.0 180Q126.0 184.8 168.0 180Q210.0 175.2 252.0 180Q294.0 184.8 336.0 180Q378.0 175.2 420.0 180Q462.0 184.8 504.0 180Q546.0 175.2 588.0 180Q630.0 184.8 672.0 180Q714.0 175.2 756.0 180Q798.0 184.8 840.0 180Q882.0 175.2 924.0 180Q966.0 184.8 1008.0 180" fill="none" stroke="#7FDCEB" stroke-opacity="0.15" stroke-width="1.2"/>
+<path class="s2" d="M0 208Q52.5 201.6 105.0 208Q157.5 214.4 210.0 208Q262.5 201.6 315.0 208Q367.5 214.4 420.0 208Q472.5 201.6 525.0 208Q577.5 214.4 630.0 208Q682.5 201.6 735.0 208Q787.5 214.4 840.0 208Q892.5 201.6 945.0 208Q997.5 214.4 1050.0 208" fill="none" stroke="#7FDCEB" stroke-opacity="0.1" stroke-width="1.2"/>
+<g clip-path="url(#b0)" opacity="0.330"><g class="r0" transform="translate(0.00 0)"><use href="#name" transform="matrix(1 0 0 -1 0 268)"/></g></g>
+<g clip-path="url(#b1)" opacity="0.316"><g class="r1" transform="translate(0.86 0)"><use href="#name" transform="matrix(1 0 0 -1 0 268)"/></g></g>
+<g clip-path="url(#b2)" opacity="0.297"><g class="r2" transform="translate(-0.28 0)"><use href="#name" transform="matrix(1 0 0 -1 0 268)"/></g></g>
+<g clip-path="url(#b3)" opacity="0.273"><g class="r3" transform="translate(-1.28 0)"><use href="#name" transform="matrix(1 0 0 -1 0 268)"/></g></g>
+<g clip-path="url(#b4)" opacity="0.245"><g class="r4" transform="translate(0.85 0)"><use href="#name" transform="matrix(1 0 0 -1 0 268)"/></g></g>
+<g clip-path="url(#b5)" opacity="0.212"><g class="r5" transform="translate(1.69 0)"><use href="#name" transform="matrix(1 0 0 -1 0 268)"/></g></g>
+<g clip-path="url(#b6)" opacity="0.176"><g class="r6" transform="translate(-1.81 0)"><use href="#name" transform="matrix(1 0 0 -1 0 268)"/></g></g>
+<g clip-path="url(#b7)" opacity="0.138"><g class="r7" transform="translate(-1.92 0)"><use href="#name" transform="matrix(1 0 0 -1 0 268)"/></g></g>
+<g clip-path="url(#b8)" opacity="0.098"><g class="r8" transform="translate(3.17 0)"><use href="#name" transform="matrix(1 0 0 -1 0 268)"/></g></g>
+<g clip-path="url(#b9)" opacity="0.057"><g class="r9" transform="translate(1.72 0)"><use href="#name" transform="matrix(1 0 0 -1 0 268)"/></g></g>
+<g clip-path="url(#b10)" opacity="0.020"><g class="r10" transform="translate(-4.84 0)"><use href="#name" transform="matrix(1 0 0 -1 0 268)"/></g></g>
+<line x1="0" y1="134" x2="840" y2="134" stroke="#7FDCEB" stroke-opacity=".6"/>
+<use href="#name"/>
+<g text-anchor="end">
+<text x="800" y="74" font-size="19" font-weight="600" fill="#EAF7FB">AI engineer</text>
+<text x="800" y="99" font-size="16" fill="#9DC4D6">Building clean, fast web apps</text>
+<text x="800" y="122" font-size="16" fill="#9DC4D6">Bekasi, Indonesia</text>
+</g>
+</g>
+</svg>

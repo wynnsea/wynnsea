@@ -1,88 +1,33 @@
-<!-- Everything marked DUMMY below is placeholder content. Replace it before pushing. -->
+<!-- The SVGs in assets/ are drawn by scripts/update_profile.py. Edit the settings at the top of that script, not the SVGs. -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="wynnsea — nautical chart banner" width="100%">
-</picture>
+<img src="assets/header.svg" alt="wynnsea, AI engineer in Bekasi, Indonesia" width="100%">
 
-<h3 align="center">Hi, I'm Wynn</h3>
-
-<p align="center">
-  Backend developer building clean, fast web apps · Bekasi, Indonesia
-</p>
-
-<p align="center">
-  <a href="https://wynnsea.my.id">Portfolio</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:wayaandeva123@gmail.com">Email</a>
-  <!-- DUMMY: replace example.com with your real profiles, or delete the links you don't use -->
-  &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/example">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://instagram.com/example">Instagram</a>
-  &nbsp;·&nbsp;
-  <a href="https://discord.com/users/example">Discord</a>
-</p>
-
-<br>
+<a href="https://wynnsea.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" alt="Portfolio"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/wayan-deva/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" alt="LinkedIn"></picture></a>
 
 ### About
 
-Backend developer focused on web services, APIs, and small developer tools.
+AI engineer working with LLMs and RAG, and the web apps around them.
 
-<!-- DUMMY: Building, Learning, and Availability -->
-- **Building** — `harbor`, a self-hosted status page
-- **Learning** — Rust
-- **Environment** — Linux, zsh, VS Code
-- **Availability** — Open to freelance backend work
+<!-- DUMMY: placeholder, replace with what you are actually building and learning -->
+Currently building `harbor`, a self-hosted status page, and learning Rust. Open to freelance work.
 
 ### Projects
 
 <!-- Filled in automatically from your pinned repos. Edits between these markers get overwritten. -->
 <!-- projects:start -->
-| Project | Built with |
-| :--- | :--- |
-| [vibe-coding-app](https://github.com/wynnsea/vibe-coding-app) | Dart |
-| [smart-home](https://github.com/wynnsea/smart-home) | Dart |
-| [ai-portfolio](https://github.com/wynnsea/ai-portfolio) | TypeScript |
-| [inventory-manajemen](https://github.com/wynnsea/inventory-manajemen) | PHP |
-| [smart-home-service](https://github.com/wynnsea/smart-home-service) | Go |
-| [photobooth](https://github.com/wynnsea/photobooth) | TypeScript |
+<a href="https://github.com/wynnsea/smart-home"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/smart-home-dark.svg"><img src="assets/projects/smart-home-light.svg" alt="smart-home, Dart" width="100%"></picture></a>
+<a href="https://github.com/wynnsea/vibe-coding-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/vibe-coding-app-dark.svg"><img src="assets/projects/vibe-coding-app-light.svg" alt="vibe-coding-app, Dart" width="100%"></picture></a>
+<a href="https://github.com/wynnsea/ai-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ai-portfolio-dark.svg"><img src="assets/projects/ai-portfolio-light.svg" alt="ai-portfolio, TypeScript" width="100%"></picture></a>
+<a href="https://github.com/wynnsea/inventory-manajemen"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/inventory-manajemen-dark.svg"><img src="assets/projects/inventory-manajemen-light.svg" alt="inventory-manajemen, PHP" width="100%"></picture></a>
+<a href="https://github.com/wynnsea/smart-home-service"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/smart-home-service-dark.svg"><img src="assets/projects/smart-home-service-light.svg" alt="smart-home-service, Go" width="100%"></picture></a>
+<a href="https://github.com/wynnsea/photobooth"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photobooth-dark.svg"><img src="assets/projects/photobooth-light.svg" alt="photobooth, TypeScript" width="100%"></picture></a>
 <!-- projects:end -->
 
 ### Stack
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,ts,rust,postgres,redis,docker,githubactions,linux,git,vscode&perline=10&theme=dark">
-    <img src="https://skillicons.dev/icons?i=go,ts,rust,postgres,redis,docker,githubactions,linux,git,vscode&perline=10&theme=light" alt="Go, TypeScript, Rust, PostgreSQL, Redis, Docker, GitHub Actions, Linux, Git, and VS Code" height="38">
-  </picture>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="AI: LLM, RAG, Qdrant. Languages: Go, TypeScript. Web: Laravel, Next.js, Tailwind CSS. Data: Supabase, MySQL. Tools: Docker, Linux, Git, Antigravity." width="100%"></picture>
 
 ### Activity
 
 <!-- Updated daily by .github/workflows/update-profile.yml -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divelog-dark.svg">
-    <img src="assets/divelog-light.svg" alt="GitHub activity summary" width="48%">
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=wynnsea&background=0C2638&border=1C4760&stroke=1C4760&ring=5BC0EB&fire=F06CB8&currStreakNum=E9F3F2&sideNums=E9F3F2&currStreakLabel=5BC0EB&sideLabels=86AEBF&dates=86AEBF&border_radius=8">
-    <img src="https://streak-stats.demolab.com?user=wynnsea&background=FFFFFF&border=C2E0EB&stroke=C2E0EB&ring=2A7AA0&fire=B3126F&currStreakNum=12324A&sideNums=12324A&currStreakLabel=2A7AA0&sideLabels=3D6478&dates=3D6478&border_radius=8" alt="Contribution streak" width="48%">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/tide-dark.svg">
-    <img src="assets/tide-light.svg" alt="Commit activity over the last 12 months" width="100%">
-  </picture>
-</p>
-
-<details>
-  <summary>3D contribution view</summary>
-  <br>
-  <img src="profile-3d-contrib/profile-sea.svg" alt="Contributions over the last year as 3D blocks" width="100%">
-</details>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="Contributions in the last year and commits per month" width="100%"></picture>
