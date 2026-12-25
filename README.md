@@ -15,9 +15,9 @@ Currently building `harbor`, a self-hosted status page, and learning Rust. Open 
 
 <!-- Filled in automatically from your pinned repos. Edits between these markers get overwritten. -->
 <!-- projects:start -->
+<a href="https://github.com/wynnsea/ai-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ai-portfolio-dark.svg"><img src="assets/projects/ai-portfolio-light.svg" alt="ai-portfolio, TypeScript" width="100%"></picture></a>
 <a href="https://github.com/wynnsea/smart-home"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/smart-home-dark.svg"><img src="assets/projects/smart-home-light.svg" alt="smart-home, Dart" width="100%"></picture></a>
 <a href="https://github.com/wynnsea/vibe-coding-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/vibe-coding-app-dark.svg"><img src="assets/projects/vibe-coding-app-light.svg" alt="vibe-coding-app, Dart" width="100%"></picture></a>
-<a href="https://github.com/wynnsea/ai-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ai-portfolio-dark.svg"><img src="assets/projects/ai-portfolio-light.svg" alt="ai-portfolio, TypeScript" width="100%"></picture></a>
 <a href="https://github.com/wynnsea/inventory-manajemen"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/inventory-manajemen-dark.svg"><img src="assets/projects/inventory-manajemen-light.svg" alt="inventory-manajemen, PHP" width="100%"></picture></a>
 <a href="https://github.com/wynnsea/smart-home-service"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/smart-home-service-dark.svg"><img src="assets/projects/smart-home-service-light.svg" alt="smart-home-service, Go" width="100%"></picture></a>
 <a href="https://github.com/wynnsea/photobooth"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photobooth-dark.svg"><img src="assets/projects/photobooth-light.svg" alt="photobooth, TypeScript" width="100%"></picture></a>
